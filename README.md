@@ -14,3 +14,8 @@ We are comsci students and Pisay scholars! We are doing comsci work
 - Learn how to use Github.
 - Understand branching and merging.
 - Practice collaborating on projects.
+
+## Tools We Use
+- GitHub
+- Visual Studio Code
+- Google Docs
