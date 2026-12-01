@@ -4,7 +4,8 @@
 We are comsci students JJ
 
 ## Members
-| Name | Role |
+| Name | Role | Github Username |
 | --- | --- |
-| KJPM-J | Developer A |
-| jillky-py | Developer B |
+| Jaiden | Developer A |[KJPM-J](#KJPM-J)|
+
+| Jillian | Developer B |[jillky-py](#jillky-py)|
