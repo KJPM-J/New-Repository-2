@@ -1,1 +1,4 @@
-# New-Repository-2
+# Team JJ
+
+## About Us
+We are comsci students JJ
