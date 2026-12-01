@@ -1,7 +1,8 @@
 # Team JJ
 
 ## About Us
-We are comsci students doing comsci work
+We are comsci students and Pisay scholars! We are doing comsci work
+
 
 ## Members
 | Name | Role | Github Username |
