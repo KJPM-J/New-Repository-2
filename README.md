@@ -1,6 +1,6 @@
 # Team JJ
 
-## About Us
+## About
 We are comsci students and Pisay scholars! We are doing comsci work
 
 
@@ -26,4 +26,11 @@ We are comsci students and Pisay scholars! We are doing comsci work
 - GitHub
 - Visual Studio Code
 - Google Docs
+
+## Tables of Contents
+-[About](#about)
+-[Members](#members)
+-[Learning Goals](#learning-goals)
+-[Meeting Schedule](#meeting-schedule)
+-[Tools We Use](#tools-we-use)
 
