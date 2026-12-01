@@ -8,3 +8,8 @@ We are comsci students JJ
 | --- | --- | --- |
 | Jaiden | Developer A |[KJPM-J](#KJPM-J)|
 | Jillian | Developer B |[jillky-py](#jillky-py)|
+
+## Learning Goals
+- Learn how to use Github.
+- Understand branching and merging.
+- Practice collaborating on projects.
