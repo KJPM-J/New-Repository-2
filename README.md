@@ -1,7 +1,7 @@
 # Team JJ
 
 ## About Us
-We are comsci students JJ
+We are comsci students doing comsci work
 
 ## Members
 | Name | Role | Github Username |
