@@ -1,7 +1,7 @@
 # Team JJ
 
 ## About Us
-We are comsci students JJ
+We are Pisay Scholars!
 
 ## Members
 | Name | Role | Github Username |
